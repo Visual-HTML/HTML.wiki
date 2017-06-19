@@ -5,5 +5,5 @@ HTML, repository for all basic HTML code structure such as found at : https://de
 Basic HTML : 
 https://www.w3.org/TR/html51/semantics.html#semantics
 
-This is close to controls found in all HTML ediors, div, spans, form, list.
+This is close to controls found in all HTML editors, div, spans, form, list.
 
